@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full House - Poker Game Tracker Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .faq-item h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .faq-item p {
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .contact-box h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            display: inline-block;
+            padding: 12px 30px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: all 0.3s;
+        }
+        
+        .contact-box a:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #666;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .feature-list li {
+            padding: 12px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .feature-list li:before {
+            content: "🃏";
+            position: absolute;
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🃏 Full House</h1>
+            <p>Professional Poker Game Tracker & Settlement App</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2>About Full House</h2>
+                <p>Full House is the ultimate poker game management app that helps you track buy-ins, cash-outs, and automatically calculate who owes whom at the end of the game. Perfect for home games and casual poker nights!</p>
+                
+                <ul class="feature-list">
+                    <li>Track multiple games simultaneously</li>
+                    <li>Record buy-ins and cash-outs with timestamps</li>
+                    <li>Automatic payment plan calculation</li>
+                    <li>Venmo integration for easy settlements</li>
+                    <li>SMS reminders for payment requests</li>
+                    <li>Multi-player support with friends and groups</li>
+                    <li>Complete game history and transaction logs</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Frequently Asked Questions</h2>
+                
+                <div class="faq-item">
+                    <h3>How do I create a game?</h3>
+                    <p>Tap the "Create" button on the Games tab, enter a game name, and start adding players with their buy-ins. The app will automatically track all transactions.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How does the payment plan work?</h3>
+                    <p>When you end a game, Full House calculates the optimal payment plan to settle all debts. It shows exactly who owes whom and how much, minimizing the number of transactions needed.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I use Venmo for payments?</h3>
+                    <p>Yes! Add Venmo usernames to your players' profiles, and the app will generate direct Venmo payment links and QR codes for easy settlements.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What if the pot doesn't match the cash-outs?</h3>
+                    <p>Full House detects discrepancies and offers two options: split the difference among all players, or ignore it. You can change your choice at any time from the payment plan page.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can multiple users access the same game?</h3>
+                    <p>Yes! All participants can view games they're part of. Send friend requests to other users, and they'll be able to see the games and payment plans on their own devices.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How do I add custom players without the app?</h3>
+                    <p>Go to the Friends tab, tap "Add Custom", and either enter their information manually or use "Add from Contacts" to import from your phone's contacts.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can I reopen a completed game?</h3>
+                    <p>Yes! If you need to make corrections, tap "Reopen Game" from the payment plan page. The game will move back to active games and you can edit transactions.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Is my data secure?</h3>
+                    <p>Yes! All data is encrypted and stored securely. Only you and the users you explicitly share games with can access your game data.</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Privacy Policy</h2>
+                <p><strong>Data Collection:</strong> Full House collects only the information you provide (names, Venmo usernames, phone numbers) to facilitate game tracking and settlements. We do not sell or share your data with third parties.</p>
+                
+                <p><strong>Data Storage:</strong> Your data is stored securely using industry-standard encryption. Game data is synced across your devices using your account.</p>
+                
+                <p><strong>Contact Information:</strong> Phone numbers are used solely for SMS reminders and are never made publicly searchable or shared without your permission.</p>
+                
+                <p><strong>Authentication:</strong> We support Apple Sign In and Google Sign In for secure authentication. We do not store your passwords.</p>
+            </div>
+            
+            <div class="section">
+                <div class="contact-box">
+                    <h3>Need Help?</h3>
+                    <p>Have questions, feedback, or need support?</p>
+                    <a href="mailto:syeon721@gmail.com">Contact Support</a>
+                    <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.9;">
+                        Email: syeon721@gmail.com<br>
+                        Response time: Usually within 24 hours
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 Full House. All rights reserved.</p>
+            <p style="margin-top: 10px;">Made with ♠️ for poker players everywhere</p>
+        </div>
+    </div>
+</body>
+</html>
+
